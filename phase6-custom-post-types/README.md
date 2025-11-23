@@ -4,28 +4,106 @@
 
 ## 🎯 このPhaseの目標
 
+このPhaseを終えると、以下のことができるようになります：
+
 - カスタム投稿タイプを登録できる
 - カスタムタクソノミーを登録できる
-- カスタムフィールドを扱える
+- カスタムフィールドを安全に扱える
+- ポートフォリオ、商品、イベントなどオリジナルのコンテンツタイプを作成できる
 
 ---
 
 ## 📚 レッスン一覧
 
 ### Lesson 1: カスタム投稿タイプ
+
 register_post_type()でオリジナルの投稿タイプを作成します。
-👉 **[Lesson 1](lessons/01-custom-post-types/README.md)**
+
+- register_post_type()の基本
+- ラベルの設定
+- 主要なオプション（public, has_archive, supports等）
+- ブロックエディタ対応（show_in_rest）
+- カスタム投稿タイプ用テンプレート
+
+👉 **[Lesson 1 を始める](lessons/01-custom-post-types/README.md)**
+
+---
 
 ### Lesson 2: カスタムタクソノミー
+
 register_taxonomy()でオリジナルの分類を作成します。
-👉 **[Lesson 2](lessons/02-custom-taxonomies/README.md)**
+
+- register_taxonomy()の基本
+- 階層型（カテゴリ風）と非階層型（タグ風）
+- 投稿タイプとの関連付け
+- タクソノミーテンプレート
+- タクソノミーの表示方法
+
+👉 **[Lesson 2 を始める](lessons/02-custom-taxonomies/README.md)**
+
+---
 
 ### Lesson 3: カスタムフィールド
+
 カスタムフィールドでメタデータを追加します。
-👉 **[Lesson 3](lessons/03-custom-fields/README.md)**
+
+- get_post_meta()の使い方
+- 単一値と複数値の取得
+- **安全な表示方法（エスケープ処理）**
+- ACF（Advanced Custom Fields）との連携
+
+👉 **[Lesson 3 を始める](lessons/03-custom-fields/README.md)**
+
+---
+
+## 🤖 このPhaseでのバイブコーディング
+
+### AIへの指示のポイント
+
+Phase 6では、カスタムコンテンツタイプの実装がメインになります：
+
+- **カスタム投稿タイプ**：「ポートフォリオ用のカスタム投稿タイプを登録して。タイトル、エディタ、サムネイルをサポート。ブロックエディタ対応（show_in_rest: true）も含めて」
+- **カスタムタクソノミー**：「ポートフォリオ用のカテゴリタクソノミー（階層型）とタグタクソノミー（非階層型）を登録して」
+- **カスタムフィールド**：「カスタムフィールド'project_url'を安全に表示するコードを書いて。エスケープ処理を含めて」
+
+### 生成コードのチェックポイント
+
+Phase 6で特に確認すべきポイント：
+
+**✅ カスタム投稿タイプ**
+- [ ] register_post_type()がinitフックで登録されているか
+- [ ] show_in_restがtrueになっているか（ブロックエディタ対応）
+- [ ] labelsが適切に設定されているか
+- [ ] rewriteのslugが適切か
+
+**✅ カスタムタクソノミー**
+- [ ] register_taxonomy()がinitフックで登録されているか
+- [ ] 投稿タイプとの関連付けが正しいか
+- [ ] hierarchicalが目的に合っているか
+- [ ] show_in_restがtrueになっているか
+
+**✅ カスタムフィールド（最重要！）**
+- [ ] **get_post_meta()の値がエスケープされているか**
+- [ ] テキストにはesc_html()、URLにはesc_url()、属性にはesc_attr()
+- [ ] 値が存在するかチェックしてから表示しているか
+
+---
+
+## ✅ Phase 6 完了チェックリスト
+
+Phase 6を終える前に、以下を確認しよう：
+
+- [ ] register_post_type()でカスタム投稿タイプを登録できる
+- [ ] register_taxonomy()でカスタムタクソノミーを登録できる
+- [ ] 階層型と非階層型の違いを説明できる
+- [ ] get_post_meta()でカスタムフィールドを取得できる
+- [ ] **カスタムフィールドの値を必ずエスケープしている**
+- [ ] カスタム投稿タイプ用のテンプレートファイル名を知っている
 
 ---
 
 ## 🚀 次のステップ
 
-👉 **[Phase 7: セキュリティとパフォーマンスへ](../phase7-security-performance/README.md)**
+Phase 6を完了したら、Phase 7でセキュリティとパフォーマンスを学ぼう！
+
+👉 **[Phase 7: セキュリティとパフォーマンスへ進む](../phase7-security-performance/README.md)**
