@@ -1,0 +1,36 @@
+# Claude Code設定（個人設定なので除外）
+.claude/
+
+# macOSシステムファイル
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# WordPress
+*.log
+wp-config.php
+
+# Local by WP engine
+/app/
+/conf/
+/logs/
+
+# Node.js (if using build tools)
+node_modules/
+package-lock.json
+
+# Compiled files
+*.min.css
+*.min.js
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
