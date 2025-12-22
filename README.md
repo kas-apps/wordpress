@@ -56,7 +56,7 @@ AIと協働する新世代のエンジニアのための、実践的WordPressテ
   - 親テーマと子テーマの概念
   - テーマファイルの基本構成
 - 開発環境の選択肢
-  - Local（旧Local by Flywheel）
+  - Local(by WP engine)
   - MAMP/XAMPP
   - Docker環境
 

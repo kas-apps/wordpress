@@ -50,6 +50,7 @@ WordPressを動かすには、以下が必要：
 Localは、WordPressのローカル開発環境を簡単に構築できる無料ツール。
 
 **特徴**：
+
 - 数クリックでWordPressサイトを作成
 - 複数サイトを管理できる
 - SSL（HTTPS）も自動設定
@@ -62,7 +63,7 @@ Localは、WordPressのローカル開発環境を簡単に構築できる無料
 ### Step 1: Localのダウンロードとインストール
 
 1. **公式サイトにアクセス**
-   - https://localwp.com/ にアクセス
+   - <https://localwp.com/> にアクセス
 
 2. **ダウンロード**
    - 「Download」ボタンをクリック
@@ -142,7 +143,7 @@ define('SCRIPT_DEBUG', true);
 ### Step 5: VS Codeの設定（推奨）
 
 1. **VS Codeをインストール**
-   - https://code.visualstudio.com/ からダウンロード
+   - <https://code.visualstudio.com/> からダウンロード
 
 2. **推奨拡張機能をインストール**
    - **PHP Intelephense**：PHP補完
@@ -184,6 +185,7 @@ define('SCRIPT_DEBUG', true);
 **原因**：他のソフトウェアがポートを使用している
 
 **解決方法**：
+
 - 他のローカル開発環境（MAMP、XAMPPなど）を停止
 - Localの設定でポート番号を変更
 
@@ -192,6 +194,7 @@ define('SCRIPT_DEBUG', true);
 **原因**：サイトが起動していない
 
 **解決方法**：
+
 - Localでサイトを選択
 - 「Start site」ボタンをクリック
 
@@ -200,6 +203,7 @@ define('SCRIPT_DEBUG', true);
 **原因**：パスワードを忘れた
 
 **解決方法**：
+
 - Localでサイトを選択
 - 「Utilities」タブを開く
 - 「Reset admin password」を使用

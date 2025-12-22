@@ -388,6 +388,7 @@ add_action('wp_enqueue_scripts', 'my_first_theme_scripts');
 **原因**：style.cssのヘッダーコメントが間違っている
 
 **確認**：
+
 - `Theme Name:` が正しく記述されているか
 - コメントの形式 `/* ... */` が正しいか
 
@@ -396,6 +397,7 @@ add_action('wp_enqueue_scripts', 'my_first_theme_scripts');
 **原因**：wp_enqueue_styleが実行されていない
 
 **確認**：
+
 ```php
 // functions.php で正しく読み込まれているか
 function my_first_theme_scripts() {
@@ -409,6 +411,7 @@ add_action('wp_enqueue_scripts', 'my_first_theme_scripts');
 **原因**：wp_head()やwp_footer()がない
 
 **確認**：
+
 - `<?php wp_head(); ?>` が `</head>` の直前にあるか
 - `<?php wp_footer(); ?>` が `</body>` の直前にあるか
 
